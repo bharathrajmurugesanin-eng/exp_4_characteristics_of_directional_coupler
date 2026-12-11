@@ -32,6 +32,9 @@ The performance of a directional coupler is usually defined by two parameters:
 
 ---
 
+# EXPERIMENTAL SETUP 
+<img width="783" height="270" alt="image" src="https://github.com/user-attachments/assets/0b0576bb-4b6f-4e21-8a34-8f54ca04adf9" /
+
 
 
 ## Procedure
