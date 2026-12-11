@@ -69,7 +69,8 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/3af65cd7-2fa3-4ebd-b248-f5798e7a4cb7" />
+<img width="1292" height="1280" alt="WhatsApp Image 2026-12-11 at 11 38 01 AM" src="https://github.com/user-attachments/assets/9e709ef8-3c8d-437a-800a-ee7892c02fde" />
+
 
 
 
